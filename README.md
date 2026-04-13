@@ -85,4 +85,4 @@ astro dev start
 
 👨‍💻 Author
 
-Pranjal Pinto
+Pranjal  B Pinto
